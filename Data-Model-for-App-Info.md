@@ -1,3 +1,4 @@
+JSON format for sending to /songs
 ```
 data: {  
         "song":       {    
@@ -19,4 +20,12 @@ data: {
         "heart_rate": float
       }
 ```
+JSON Format for sending to songs/:id
+
+```
+data:{
+      heart_rate: float
+}
+```
+
 [Spotify Reference](https://developer.spotify.com/web-api/get-audio-features/)
